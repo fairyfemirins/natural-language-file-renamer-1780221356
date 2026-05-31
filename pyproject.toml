@@ -1,0 +1,16 @@
+[tool.setuptools]
+py-modules = ["nlrename"]
+
+[project]
+name = "natural-language-file-renamer"
+version = "0.1.0"
+description = "A CLI tool to rename files using natural language patterns"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    {name = "Femirins"},
+]
+license = {text = "MIT"}
+
+[project.scripts]
+nlrename = "nlrename:main"
